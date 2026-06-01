@@ -27,7 +27,11 @@ This roadmap defines the sequence of execution for CareerFlow AI v1.0, translati
   1. User can register, verify, log in, and log out with email/password.
   2. User can authenticate via Google OAuth.
   3. User can save their profile settings (skills, preferences, experience level).
-**Plans**: TBD
+**Plans**: 1 plan
+
+Plans:
+- [ ] 01-01: Implement Core Authentication and Profile schemas, backend security filters, REST endpoints, and React frontend UI screens.
+
 
 ### Phase 2: Resume Ingestion & AI Profile
 **Goal**: Resume upload and parsing.
@@ -117,7 +121,7 @@ This roadmap defines the sequence of execution for CareerFlow AI v1.0, translati
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. User Auth & Profile | 0/TBD | Not started | - |
+| 1. User Auth & Profile | 0/1 | Not started | - |
 | 2. Resume Ingestion | 0/TBD | Not started | - |
 | 3. Job Aggregation | 0/TBD | Not started | - |
 | 4. Job Search | 0/TBD | Not started | - |
